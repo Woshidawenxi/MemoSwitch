@@ -85,3 +85,9 @@ python -m memoswitch recover --demo --lang zh
 ## 许可
 
 MemoSwitch 原创部分采用 [PolyForm Noncommercial 1.0.0](LICENSE)，商业使用需另行获得许可。原有 MIT 授权部分保留原条款，详见 [NOTICE](NOTICE)。本项目独立开发，与所支持的平台没有隶属关系。
+
+## DeepSeek Harness
+
+在插件页启用「自定义插件索引」，到「发现」添加[作者维护的 MemoSwitch 索引](https://woshidawenxi.github.io/MemoSwitch/dsh/index.json)。核对 Git 来源后安装。也可以运行 `dsh plugin --profile web add github:Woshidawenxi/MemoSwitch`，再重启该配置。
+
+试着说「用 MemoSwitch 打开中文虚构示例」。需要 Python 3.11 或更高版本。处理真实对话时，指定本机导出包和插件外的私有目录。安装插件不会授予 ChatGPT 历史访问权。

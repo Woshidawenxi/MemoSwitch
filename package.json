@@ -1,0 +1,34 @@
+{
+  "name": "dsh-plugin-memoswitch",
+  "version": "0.1.0",
+  "description": "Archive exported ChatGPT chats locally. Review project decisions, preferences and next steps before sharing with a new AI.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "type": "module",
+  "homepage": "https://woshidawenxi.github.io/MemoSwitch/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Woshidawenxi/MemoSwitch.git"
+  },
+  "main": "./dsh/index.js",
+  "files": [
+    "dsh",
+    "skills/memoswitch/SKILL.md",
+    "memoswitch/**/*.py",
+    "memoswitch/en.json",
+    "memoswitch/recover.html",
+    "docs/*.md",
+    "NOTICE",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "chatgpt",
+    "memory-migration"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  }
+}

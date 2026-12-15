@@ -85,3 +85,9 @@ Raw archives and ZIPs can contain private content. They are unencrypted. Keep th
 ## License
 
 Original MemoSwitch contributions use [PolyForm Noncommercial 1.0.0](LICENSE). Commercial use requires separate permission. Earlier MIT-licensed portions retain their terms. See [NOTICE](NOTICE). MemoSwitch is independent of the services it supports.
+
+## DeepSeek Harness
+
+Enable Custom plugin indexes in Plugins, then add this [MemoSwitch index](https://woshidawenxi.github.io/MemoSwitch/dsh/index.json) in Discover. Review the Git source before installing. This is a publisher-maintained index. You can also run `dsh plugin --profile web add github:Woshidawenxi/MemoSwitch` and restart the profile.
+
+Ask “Use MemoSwitch to try a fictional demo in English.” Python 3.11+ is required. For real chats, select a local export and a private workspace outside the plugin. A DSH install does not grant access to ChatGPT history.

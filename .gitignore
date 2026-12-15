@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+dist/
+/data/
+/archive/
+/incoming/
+config.local.json
+*.sqlite3
+.env
+
+# Local collection state
+private-activity/
+originals/
+receipts/
+*.db
+*.db-*
+*.sqlite3-*
+signals.json
+inventory.json
+*.jsonl
+*.zst
+*.whl
+*.zip
+.memoswitch-language

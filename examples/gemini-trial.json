@@ -1,0 +1,24 @@
+{
+  "threads": [
+    {
+      "id": "synthetic-gemini-cloud-trial",
+      "source": "gemini",
+      "title": "Fictional cloud trial",
+      "coverage": "synthetic sample",
+      "messages": [
+        {
+          "id": "user-1",
+          "role": "user",
+          "time": "2026-01-15T12:00:00Z",
+          "text": "Please save a note about our fictional reading list."
+        },
+        {
+          "id": "assistant-1",
+          "role": "assistant",
+          "time": "2026-01-15T12:00:01Z",
+          "text": "The fictional reading list contains one story."
+        }
+      ]
+    }
+  ]
+}

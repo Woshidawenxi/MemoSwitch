@@ -1,0 +1,36 @@
+{
+  "threads": [
+    {
+      "id": "synthetic-session",
+      "source": "example-product",
+      "title": "Fictional museum signs",
+      "coverage": "synthetic sample, not real user data",
+      "messages": [
+        {
+          "id": "user-1",
+          "role": "user",
+          "text": "Draft a label for a fictional moon exhibit.",
+          "assets": [
+            {
+              "id": "brief-1",
+              "kind": "file",
+              "name": "brief.txt",
+              "local_path": "incoming/brief.txt"
+            },
+            {
+              "id": "missing-image-1",
+              "kind": "image",
+              "name": "missing-example.png",
+              "url": "https://example.invalid/missing-example.png"
+            }
+          ]
+        },
+        {
+          "id": "assistant-1",
+          "role": "assistant",
+          "text": "Sample label for the imaginary exhibit: A walk on the Moon."
+        }
+      ]
+    }
+  ]
+}

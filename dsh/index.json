@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "title": {
+    "en": "MemoSwitch",
+    "zh": "MemoSwitch 记忆迁移"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-memoswitch",
+      "author": "Woshidawenxi",
+      "title": "MemoSwitch",
+      "description": {
+        "en": "Move exported chats and reviewed memory to another AI. Python 3.11+. Noncommercial.",
+        "zh": "迁移聊天原文和核对过的记忆。需 Python 3.11+，限非商用。"
+      },
+      "homepage": "https://github.com/Woshidawenxi/MemoSwitch",
+      "repository": {
+        "url": "https://github.com/Woshidawenxi/MemoSwitch"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797305988,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Woshidawenxi/MemoSwitch",
+            "commit": "b89652d3e79e218eddf839ba68386419ded075ab"
+          }
+        }
+      ]
+    }
+  ]
+}
